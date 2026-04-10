@@ -3,7 +3,7 @@ import { z } from 'zod'
 
 const envSchema = z.object({
   NODE_ENV: z.enum(['development', 'production', 'test']).default('development'),
-  PORT: z.coerce.number().default(8005),
+  PORT: z.coerce.number().default(8003),
 
   DATABASE_URL: z.string().min(1),
 
@@ -22,9 +22,9 @@ const envSchema = z.object({
   RESEND_API_KEY: z.string().optional(),
   EMAIL_FROM: z.string().default('CAFlow <noreply@caflow.app>'),
 
-  APP_URL: z.string().default('http://localhost:5172'),
+  APP_URL: z.string().default('http://localhost:5176'),
   CLIENT_PORTAL_URL: z.string().default('http://localhost:5174'),
-  SERVER_URL: z.string().default('http://localhost:8005'),
+  SERVER_URL: z.string().default('http://localhost:8003'),
 })
 
 const parsed = envSchema.safeParse(process.env)

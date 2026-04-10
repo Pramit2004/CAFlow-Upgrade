@@ -10,10 +10,10 @@ export default defineConfig({
     },
   },
   server: {
-    port: 5172,
+    port: 5176,
     proxy: {
       '/api': {
-        target: 'http://localhost:8005',
+        target: 'http://localhost:8003',
         changeOrigin: true,
       },
     },

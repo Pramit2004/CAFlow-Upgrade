@@ -84,7 +84,7 @@ Required values:
 
 ### 5. Start dev servers
 ```bash
-pnpm dev          # Runs server (:8005) + ca-portal (:5172) in parallel
+pnpm dev          # Runs server (:8003) + ca-portal (:5176) in parallel
 ```
 
 Or individually:
@@ -94,8 +94,8 @@ pnpm dev:portal   # Frontend only
 ```
 
 ### 6. Open in browser
-- **CA Portal**: http://localhost:5172
-- **API Health**: http://localhost:8005/health
+- **CA Portal**: http://localhost:5176
+- **API Health**: http://localhost:8003/health
 
 ## Build Phases
 
